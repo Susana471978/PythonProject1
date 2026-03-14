@@ -1,0 +1,1 @@
+print("el nombre de la cerveza es: ' "+(input("Dime un nombre de mascota: ")) +" "+ input("tu pais para viajar es:")+ " ' ")
